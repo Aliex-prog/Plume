@@ -1,12 +1,12 @@
 # Publication programmée d'une release de Plume.
 # alex crée la release en BROUILLON (« Save draft ») avec ses fichiers ;
 # à l'heure prévue, GitHub la publie toute seule et la marque « Latest ».
-# Heure en UTC : 13:30 UTC = 14:30 à Paris en hiver.
+# Heure en UTC : 11:00 UTC = 12:00 à Paris en hiver (lundi 11 janvier 2027).
 name: Publication programmée
 
 on:
   schedule:
-    - cron: "30 13 14 1 *"
+    - cron: "0 11 11 1 *"
   workflow_dispatch: {}
 
 permissions:
