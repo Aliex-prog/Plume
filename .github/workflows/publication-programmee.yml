@@ -1,0 +1,42 @@
+# Publication programmée d'une release de Plume.
+# alex crée la release en BROUILLON (« Save draft ») avec ses fichiers ;
+# à l'heure prévue, GitHub la publie toute seule et la marque « Latest ».
+# Heure en UTC : 13:30 UTC = 14:30 à Paris en hiver.
+name: Publication programmée
+
+on:
+  schedule:
+    - cron: "30 13 14 1 *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+env:
+  TAG: v1.1
+  YEAR: "2027"
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publier le brouillon
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%Y)" != "$YEAR" ]; then
+            echo "Pas cette année : rien à faire."; exit 0
+          fi
+          id=$(gh api "repos/$REPO/releases" --paginate \
+            --jq ".[] | select(.draft and .tag_name == \"$TAG\") | .id" | head -n1)
+          if [ -z "$id" ]; then
+            echo "Aucun brouillon avec le tag $TAG (déjà publié ?)."; exit 0
+          fi
+          names=$(gh api "repos/$REPO/releases/$id" --jq '[.assets[].name] | join(" ")')
+          for f in latest.json "plume-$TAG.apk" "plume-$TAG-32bit.apk"; do
+            case " $names " in *" $f "*) ;; *) echo "Fichier manquant : $f"; exit 1 ;; esac
+          done
+          gh api -X PATCH "repos/$REPO/releases/$id" -F draft=false -f make_latest=true >/dev/null
+          echo "Plume $TAG publiée."
