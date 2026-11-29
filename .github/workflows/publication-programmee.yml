@@ -4,9 +4,10 @@
 # Heure en UTC : 11:00 UTC = 12:00 à Paris en hiver (lundi 11 janvier 2027).
 name: Publication programmée
 
+# Aucune publication programmée pour l'instant (sortie de la 1.2 du 11 janvier
+# annulée par alex le 29/11/2026). Pour en reprogrammer une : remettre un bloc
+# « schedule » avec l'heure en UTC, et mettre le bon TAG ci-dessous.
 on:
-  schedule:
-    - cron: "0 11 11 1 *"
   workflow_dispatch: {}
 
 permissions:
