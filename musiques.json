@@ -1,0 +1,387 @@
+{
+ "version": 1,
+ "licence": "CC0 1.0 / domaine public",
+ "source": "https://huggingface.co/datasets/mrfakename/cc0-music-captioned",
+ "morceaux": [
+  {
+   "id": "p179-11",
+   "titre": "Électro n°1",
+   "style": "energie",
+   "duree": 138,
+   "taille": 1702945,
+   "fichier": "p179-11.m4a",
+   "sha256": "5e152627e1967afd85185f47b2dedb6b3c467023df45806709a0f6051ad8f1c5",
+   "bpm": 72
+  },
+  {
+   "id": "p492-09",
+   "titre": "Techno n°1",
+   "style": "energie",
+   "duree": 209,
+   "taille": 2624564,
+   "fichier": "p492-09.m4a",
+   "sha256": "1d0601cd2645baa77d0bc54f8d39705c9ec2d153de23695d3cc9ce88963d4d91",
+   "bpm": 86
+  },
+  {
+   "id": "p080-12",
+   "titre": "Pop-rock n°1",
+   "style": "energie",
+   "duree": 143,
+   "taille": 1750096,
+   "fichier": "p080-12.m4a",
+   "sha256": "49645e2e7d86fa16bc092ac752e16ee9a5f587e95b4d876b33f0473b194d54c3",
+   "bpm": 89
+  },
+  {
+   "id": "p256-00",
+   "titre": "Pop-rock n°2",
+   "style": "energie",
+   "duree": 145,
+   "taille": 1778081,
+   "fichier": "p256-00.m4a",
+   "sha256": "de97da0cccf96b763a31e1be070200975ec40f4198f054650d15f69b95bf5204",
+   "bpm": 89
+  },
+  {
+   "id": "p121-09",
+   "titre": "Dance n°1",
+   "style": "energie",
+   "duree": 192,
+   "taille": 2367191,
+   "fichier": "p121-09.m4a",
+   "sha256": "114a32d2e38792a7552f49d3812487bed790e52075e71b6f65ff9824fb9780b3",
+   "bpm": 92
+  },
+  {
+   "id": "p489-02",
+   "titre": "Dance n°2",
+   "style": "energie",
+   "duree": 195,
+   "taille": 2391797,
+   "fichier": "p489-02.m4a",
+   "sha256": "337f1d62c6fc42ce4acefa1812fb3813330f3a9cd1df1b776598f5e913e1db13",
+   "bpm": 92
+  },
+  {
+   "id": "p079-15",
+   "titre": "Dance n°3",
+   "style": "energie",
+   "duree": 115,
+   "taille": 1408144,
+   "fichier": "p079-15.m4a",
+   "sha256": "a482074383ef0c9f21fa02520666cc793e4e8233f2f1bcad36325ed8125190c7",
+   "bpm": 96
+  },
+  {
+   "id": "p268-13",
+   "titre": "Hip-hop n°1",
+   "style": "energie",
+   "duree": 197,
+   "taille": 2478300,
+   "fichier": "p268-13.m4a",
+   "sha256": "c6be08639e802846aa4b12cdbf47cbd9a1b93a96e9d432af33efc5e7639c0ef2",
+   "bpm": 96
+  },
+  {
+   "id": "p456-08",
+   "titre": "Énergie n°1",
+   "style": "energie",
+   "duree": 222,
+   "taille": 2778641,
+   "fichier": "p456-08.m4a",
+   "sha256": "83961212533aec85e5acb0eb2adde0c99e3b928e1f993d9e5b8ef1a51f81e04a",
+   "bpm": 96
+  },
+  {
+   "id": "p478-01",
+   "titre": "Dance n°4",
+   "style": "energie",
+   "duree": 279,
+   "taille": 3478762,
+   "fichier": "p478-01.m4a",
+   "sha256": "676d85cfd4c7fe06ad61997ec6969a903e3b54cb803c6e485b13e000eea60bb7",
+   "bpm": 96
+  },
+  {
+   "id": "p492-01",
+   "titre": "Funk n°1",
+   "style": "energie",
+   "duree": 202,
+   "taille": 2499016,
+   "fichier": "p492-01.m4a",
+   "sha256": "71fdc217a128119c4eb4f124f9e8c77a85ea6db8f7ee8955d937f8010d9956bf",
+   "bpm": 96
+  },
+  {
+   "id": "p121-15",
+   "titre": "Rock n°1",
+   "style": "energie",
+   "duree": 332,
+   "taille": 4099859,
+   "fichier": "p121-15.m4a",
+   "sha256": "4278a95a5584830a66836ce47bbd174adecc76bf772ffe8fb1c2586758d9d62e",
+   "bpm": 112
+  },
+  {
+   "id": "p268-02",
+   "titre": "Dance n°5",
+   "style": "energie",
+   "duree": 119,
+   "taille": 1458528,
+   "fichier": "p268-02.m4a",
+   "sha256": "41e4c7f0cbca6241c4615a04dc9dcca08d81d7155f97a971eff6dae831a583ac",
+   "bpm": 112
+  },
+  {
+   "id": "p015-13",
+   "titre": "Dance n°6",
+   "style": "energie",
+   "duree": 231,
+   "taille": 2851847,
+   "fichier": "p015-13.m4a",
+   "sha256": "b6165b323719f4b907998ca50a025e8595d0187e0c4f15dfeedc2d9032e22fec",
+   "bpm": 112
+  },
+  {
+   "id": "p268-05",
+   "titre": "Électro n°2",
+   "style": "energie",
+   "duree": 145,
+   "taille": 1796664,
+   "fichier": "p268-05.m4a",
+   "sha256": "e4488674c96bddb2fcc570d8a6bd0bbd4455164ac3e421bad665b17bc4692daa",
+   "bpm": 117
+  },
+  {
+   "id": "p155-12",
+   "titre": "Techno n°2",
+   "style": "energie",
+   "duree": 165,
+   "taille": 2084866,
+   "fichier": "p155-12.m4a",
+   "sha256": "bcbe9e77daf4d431e7fbda5843b5417d5d1762bf6df6ba8d8ee206e09be7cc11",
+   "bpm": 123
+  },
+  {
+   "id": "p017-04",
+   "titre": "Énergie n°2",
+   "style": "energie",
+   "duree": 117,
+   "taille": 1438735,
+   "fichier": "p017-04.m4a",
+   "sha256": "76fab4237c6cbfc08da30c4a17996d5c3d5fecd2d60ff3936c67650e9726305b",
+   "bpm": 123
+  },
+  {
+   "id": "p019-09",
+   "titre": "Dance n°7",
+   "style": "energie",
+   "duree": 170,
+   "taille": 2108101,
+   "fichier": "p019-09.m4a",
+   "sha256": "55b144249131aa2bd0b845d4ff5a3d6fe0a97a03fec984194330676298103cf0",
+   "bpm": 123
+  },
+  {
+   "id": "p066-10",
+   "titre": "Techno n°3",
+   "style": "energie",
+   "duree": 184,
+   "taille": 2325063,
+   "fichier": "p066-10.m4a",
+   "sha256": "567ae4f5b73f5b766d8a27f65cd2ee6a5b6e703aeaa3df96cb9203e7bb572eda",
+   "bpm": 129
+  },
+  {
+   "id": "p079-02",
+   "titre": "Électro n°3",
+   "style": "energie",
+   "duree": 239,
+   "taille": 3082717,
+   "fichier": "p079-02.m4a",
+   "sha256": "3dc6531a5072c47f4b90b404781d8483c943d8ef5cce501aee8a3a8a8e521d0d",
+   "bpm": 129
+  },
+  {
+   "id": "p247-12",
+   "titre": "Dance n°8",
+   "style": "energie",
+   "duree": 180,
+   "taille": 2202910,
+   "fichier": "p247-12.m4a",
+   "sha256": "ac76383f0aa445a6d3981e98dfbf063d8b64260585c83a48d1a7d01fb9800f38",
+   "bpm": 129
+  },
+  {
+   "id": "p262-09",
+   "titre": "Techno n°4",
+   "style": "energie",
+   "duree": 375,
+   "taille": 4557347,
+   "fichier": "p262-09.m4a",
+   "sha256": "ffbba311485c5ca01122274754c92b692d5681eb79ff0453733baee08440e832",
+   "bpm": 129
+  },
+  {
+   "id": "p277-13",
+   "titre": "Dance n°9",
+   "style": "energie",
+   "duree": 224,
+   "taille": 2762348,
+   "fichier": "p277-13.m4a",
+   "sha256": "d2255f5f2ce2b65084e8ff5a633fb56fae582141488a96a6917842b3857746d8",
+   "bpm": 129
+  },
+  {
+   "id": "p489-14",
+   "titre": "Dance n°10",
+   "style": "energie",
+   "duree": 206,
+   "taille": 2580191,
+   "fichier": "p489-14.m4a",
+   "sha256": "1425badb7bf14993c264d0b398f968251247ae16c8960be5bab73ffc829c75ef",
+   "bpm": 129
+  },
+  {
+   "id": "p080-03",
+   "titre": "Techno n°5",
+   "style": "energie",
+   "duree": 107,
+   "taille": 1349254,
+   "fichier": "p080-03.m4a",
+   "sha256": "4dece77bfd024f0dcff2215d9ccd0dae3f131167d41c8084d9a0b064007fbf91",
+   "bpm": 136
+  },
+  {
+   "id": "p066-12",
+   "titre": "Dance n°11",
+   "style": "energie",
+   "duree": 316,
+   "taille": 3972715,
+   "fichier": "p066-12.m4a",
+   "sha256": "4a3f3bb18b40418d15fec0ac55742b99965eba8b8f6d866056eaaeeae704ffa7",
+   "bpm": 136
+  },
+  {
+   "id": "p531-12",
+   "titre": "Électro n°4",
+   "style": "energie",
+   "duree": 128,
+   "taille": 1594335,
+   "fichier": "p531-12.m4a",
+   "sha256": "572a7572e88bdb97eaba7114ee7dd92886c24a3c125f299f2533c95607bab9f2",
+   "bpm": 136
+  },
+  {
+   "id": "p009-00",
+   "titre": "Pop-rock n°3",
+   "style": "energie",
+   "duree": 270,
+   "taille": 3285108,
+   "fichier": "p009-00.m4a",
+   "sha256": "9d5c3555d427be700a4890e0b9c2e6cdaa68523a5f5189d1eded7b26cdcf40b6",
+   "bpm": 136
+  },
+  {
+   "id": "p262-04",
+   "titre": "Pop-rock n°4",
+   "style": "energie",
+   "duree": 215,
+   "taille": 2633834,
+   "fichier": "p262-04.m4a",
+   "sha256": "65b45d91bc9f65018ea41abf9c4e696e15398a296c0049842b9d2d3163e35ef6",
+   "bpm": 144
+  },
+  {
+   "id": "p478-14",
+   "titre": "Pop-rock n°5",
+   "style": "energie",
+   "duree": 259,
+   "taille": 3172655,
+   "fichier": "p478-14.m4a",
+   "sha256": "df93c96b0b599ecb4a3bfb4be58f194d25c93bda8c22023169799c1fbaf76fed",
+   "bpm": 144
+  },
+  {
+   "id": "p489-13",
+   "titre": "Pop-rock n°6",
+   "style": "energie",
+   "duree": 144,
+   "taille": 1814989,
+   "fichier": "p489-13.m4a",
+   "sha256": "fb73041b37bf041ff53d970d2c0e8865aac42f224f86a06db34d9ae510b12125",
+   "bpm": 144
+  },
+  {
+   "id": "p247-05",
+   "titre": "Pop n°1",
+   "style": "energie",
+   "duree": 155,
+   "taille": 1909649,
+   "fichier": "p247-05.m4a",
+   "sha256": "6d3673e6381ec9d9af5a9f54e52c6f31e11642b5d857406bc51ea17be005e729",
+   "bpm": 152
+  },
+  {
+   "id": "p017-06",
+   "titre": "Électro n°5",
+   "style": "energie",
+   "duree": 190,
+   "taille": 2315884,
+   "fichier": "p017-06.m4a",
+   "sha256": "ba1db42bf8fffbaaee10ce8da1226140dd8caeab1f2fe8c9fbd87af6e25403d4",
+   "bpm": 152
+  },
+  {
+   "id": "p121-13",
+   "titre": "Dance n°12",
+   "style": "energie",
+   "duree": 221,
+   "taille": 2706925,
+   "fichier": "p121-13.m4a",
+   "sha256": "cca68b94f2bda737ebc94a23aa0c4da6284743a2ac1101d632d1e71e42b23922",
+   "bpm": 161
+  },
+  {
+   "id": "p017-10",
+   "titre": "Calme n°1",
+   "style": "calme",
+   "duree": 168,
+   "taille": 2089392,
+   "fichier": "p017-10.m4a",
+   "sha256": "233af1d6c6f0400bb064e513c85f22375da2d2fa28d608d42edac154194d8ddb",
+   "bpm": 81
+  },
+  {
+   "id": "p006-13",
+   "titre": "Calme n°2",
+   "style": "calme",
+   "duree": 229,
+   "taille": 2800414,
+   "fichier": "p006-13.m4a",
+   "sha256": "8318fe54ce00b06a9b4f864d0b69f7a98b68df55cad5915f7dcfc19f28c58d54",
+   "bpm": 112
+  },
+  {
+   "id": "p019-03",
+   "titre": "Calme n°3",
+   "style": "calme",
+   "duree": 149,
+   "taille": 1832311,
+   "fichier": "p019-03.m4a",
+   "sha256": "53450e328dbacac8b56bdeafabf1bdbf0c41373453011dba351e609484c841c8",
+   "bpm": 117
+  },
+  {
+   "id": "p277-00",
+   "titre": "Calme n°4",
+   "style": "calme",
+   "duree": 202,
+   "taille": 2468479,
+   "fichier": "p277-00.m4a",
+   "sha256": "ba43173bcb3764101594882c16ee2be3fd7a36e1078ad6320257e46758dcaf79",
+   "bpm": 129
+  }
+ ]
+}
